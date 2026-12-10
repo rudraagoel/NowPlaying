@@ -1,2 +1,2 @@
-SSID = "YourWifiName"
-Password="YourWifiPassword"
+#define WIFI_SSID "YourWifiName"
+#define WIFI_PASSWORD = "YourWifiPassword"
