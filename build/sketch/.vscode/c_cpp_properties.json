@@ -1,0 +1,11 @@
+#line 1 "C:\\code\\NowPlaying\\.vscode\\c_cpp_properties.json"
+{
+    "configurations": [
+        {
+            "name": "ESP32",
+            "compileCommands": "C:/code/NowPlaying/build/compile_commands.json",
+            "intelliSenseMode": "windows-gcc-x86"
+        }
+    ],
+    "version": 4
+}
