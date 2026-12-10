@@ -1,2 +1,2 @@
 #define WIFI_SSID "YourWifiName"
-#define WIFI_PASSWORD = "YourWifiPassword"
+#define WIFI_PASSWORD  "YourWifiPassword"
