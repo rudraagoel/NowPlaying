@@ -1,0 +1,2 @@
+SSID = "YourWifiName"
+Password="YourWifiPassword"
