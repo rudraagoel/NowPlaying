@@ -1,14 +1,20 @@
 #include <Arduino.h>
 #include <WiFi.h>
-
+#include <WiFiType.h>
+#include <Network.h>
+#include <NetworkEvents.h>
 
 // Import Secrets
 #include "secrets.h"
-
-
-// begin esp32 
-void setup(){
-  Serial.begin(115200);
+// register wifi connection getting ip6
+void onWiFiEvent(decltype(ARDUINO_EVENT_WIFI_STA_GOT_IP6) event) {
+  if (event == ARDUINO_EVENT_WIFI_STA_GOT_IP6) {
+    Serial.print("\nGlobal IPv6 Assigned: ");
+    Serial.println(WiFi.globalIPv6());
+  }
+}
+// begin wifi connection
+void setup_wifi(){
   WiFi.onEvent(onWiFiEvent);
   WiFi.enableIPv6();
   WiFi.begin(WIFI_SSID, WIFI_PASSWORD);
@@ -20,7 +26,7 @@ void setup(){
   Serial.println( WiFi.localIP());
 }
 
-void loop(){
+void loop_printIP(){
   delay(1000);
   printAllIP();
 
@@ -41,9 +47,3 @@ void printAllIP(){
   printIPV6Global();
 }
 
-void onWiFiEvent(WiFiEvent_t event, WiFiEventInfo_t info) {
-  if (event == ARDUINO_EVENT_WIFI_STA_GOT_IP6) {
-    Serial.print("\nGlobal IPv6 Assigned: ");
-    Serial.println(WiFi.globalIPv6());
-  }
-}
