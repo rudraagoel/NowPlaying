@@ -1,9 +1,9 @@
-
-
 void setup(){
     Serial.begin(115200);
     setup_wifi();
+    printAllIP();
 }
 void loop(){
-    loop_printIP();
+    delay(100);
+    
 }
