@@ -447,6 +447,8 @@
                 "C:\\Users\\rudra\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\4.0.0\\libraries\\NetworkClientSecure\\src",
                 "C:\\Users\\rudra\\OneDrive\\Documents\\Arduino\\libraries\\SlackAPI\\src",
                 "C:\\Users\\rudra\\OneDrive\\Documents\\Arduino\\libraries\\ArduinoJson\\src",
+                "C:\\Users\\rudra\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\4.0.0\\libraries\\HTTPClient\\src",
+                "C:\\Users\\rudra\\OneDrive\\Documents\\Arduino\\libraries\\ArduinoWebsockets\\src",
                 "C:\\Users\\rudra\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-x32\\2512\\xtensa-esp-elf\\include\\c++\\15.2.0",
                 "C:\\Users\\rudra\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-x32\\2512\\xtensa-esp-elf\\include\\c++\\15.2.0\\xtensa-esp-elf\\esp32",
                 "C:\\Users\\rudra\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-x32\\2512\\xtensa-esp-elf\\include\\c++\\15.2.0\\backward",

@@ -25,7 +25,10 @@ void setup_wifi(){
   while (WiFi.status() != WL_CONNECTED){
     delay(500);
   }
+  if (wssUrl != "") {
+
     client.setInsecure(); 
+  }
 
   Serial.print("Local IPv4 address: ");
   Serial.println( WiFi.localIP());
