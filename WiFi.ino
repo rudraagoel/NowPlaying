@@ -4,8 +4,7 @@
 #include <Network.h>
 #include <NetworkEvents.h>
 #include <WiFiClientSecure.h>
-// Import Secrets
-#include "secrets.h"
+
 // register wifi connection getting ip6
 void onWiFiEvent(decltype(ARDUINO_EVENT_WIFI_STA_GOT_IP6) event) {
   if (event == ARDUINO_EVENT_WIFI_STA_GOT_IP6) {
@@ -25,10 +24,9 @@ void setup_wifi(){
   while (WiFi.status() != WL_CONNECTED){
     delay(500);
   }
-  if (wssUrl != "") {
 
     client.setInsecure(); 
-  }
+  
 
   Serial.print("Local IPv4 address: ");
   Serial.println( WiFi.localIP());
