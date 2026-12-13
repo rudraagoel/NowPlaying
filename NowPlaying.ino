@@ -44,7 +44,7 @@ void loop(){
     // Helper function that returns a String:
     String track = sp.current_track_name();
 
-    if (track != lastTrack && track != "Something went wrong") {
+    if (track != "Something went wrong") {
       lastTrack = track;
       String artist = sp.current_artist_names();
       updateSlackStatus(track, artist, getRemainingMs());

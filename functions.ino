@@ -7,12 +7,13 @@ void updateSlackStatus(String songName, String ArtistName, int remainingSeconds)
     time(&now); // Get current Unix timestamp in seconds
 
     // Calculate exact Unix timestamp when the song ends (0 = don't expire if NTP hasn't synced yet)
-    int expirationUnix = (now > 100000) ? (int)(now + (remainingSeconds / 1000)) : 0;
     String status = "Listening to " + songName + " by " + ArtistName;
-
-    slack.setCustomStatus(status.c_str(), ":musical_note:", expirationUnix);
+    
+    slack.setCustomStatus(status.c_str(), ":musical_note:", remainingSeconds);
 
     Serial.println("Slack Status Updated");
+    Serial.println(remainingSeconds);
+
 }
 
 void clearSlackStatus(){
