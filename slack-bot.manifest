@@ -1,0 +1,39 @@
+{
+    "display_information": {
+        "name": "NowPlaying - SpotifyXSlack"
+    },
+    "features": {
+        "bot_user": {
+            "display_name": "NowPlaying - SpotifyXSlack",
+            "always_online": false
+        }
+    },
+    "oauth_config": {
+        "scopes": {
+            "user": [
+                "users:write",
+                "users.profile:read",
+                "users.profile:write"
+            ],
+            "bot": [
+                "users:read"
+            ]
+        },
+        "pkce_enabled": false
+    },
+    "settings": {
+        "event_subscriptions": {
+            "bot_events": [
+                "user_change"
+            ]
+        },
+        "interactivity": {
+            "is_enabled": true
+        },
+        "org_deploy_enabled": true,
+        "socket_mode_enabled": true,
+        "is_mcp_enabled": false,
+        "token_rotation_enabled": false,
+        "app_level_token_rotation_enabled": false
+    }
+}

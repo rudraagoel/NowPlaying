@@ -5,4 +5,4 @@
 #define SLACK_ACCESS_TOKEN "xoxp"
 #define SLACK_APP_TOKEN "xapp"
 #define SLACK_BOT_TOKEN "xoxb"
-#define SPOTIFY_REFRESH_TOKEN "AQ---"
+#define REFRESH_TOKEN "AQ---"
